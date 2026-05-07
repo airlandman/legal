@@ -1,0 +1,436 @@
+2026-04-28 14:34:08,543 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 14:34:08,546 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 14:34:08,546 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 14:34:08,636 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 14:34:08,637 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 14:34:08,669 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 14:34:08,670 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 14:34:08,695 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 14:34:08,696 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 14:34:08,745 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 14:34:08,745 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 14:34:08,841 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 14:34:08,841 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 14:34:08,866 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 14:34:08,866 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 14:34:09,028 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 14:34:09,029 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 14:34:09,066 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 14:34:09,066 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 14:34:09,109 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 14:34:09,110 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 14:34:09,139 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 14:34:09,140 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 14:34:09,182 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 14:34:09,182 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 14:34:09,626 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 14:34:09,626 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 14:34:09,659 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 14:34:09,660 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 14:34:09,693 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 14:34:09,694 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 14:34:09,772 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 14:34:09,773 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 14:34:10,006 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 14:34:10,006 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 14:34:10,006 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 14:58:59,834 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 14:58:59,836 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 17 个文件，开始清洗...
+
+2026-04-28 14:58:59,837 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\~$人民共和国专利法_20201017.docx
+2026-04-28 14:58:59,837 - legal_rag_agent - ERROR - doc_parser.py:read_file:120 -    ❌ 读取错误: File is not a zip file
+2026-04-28 14:58:59,837 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 14:58:59,932 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:58:59,936 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 14:58:59,936 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 14:58:59,969 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:58:59,970 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 14:58:59,971 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 14:58:59,993 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:58:59,995 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 14:58:59,995 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 14:59:00,049 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,050 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 14:59:00,051 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 14:59:00,149 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,151 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 14:59:00,152 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 14:59:00,175 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,177 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 14:59:00,177 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 14:59:00,338 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,342 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 14:59:00,342 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 14:59:00,379 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,380 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 14:59:00,381 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 14:59:00,416 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,417 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 14:59:00,417 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 14:59:00,446 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,447 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 14:59:00,447 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 14:59:00,479 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,480 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 14:59:00,481 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 14:59:00,806 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,810 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 14:59:00,810 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 14:59:00,843 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,844 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 14:59:00,845 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 14:59:00,877 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,878 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 14:59:00,878 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 14:59:00,957 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 14:59:00,960 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 14:59:00,960 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 14:59:01,175 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:187 - ℹ️ 未找到特定标记，保留原文。
+2026-04-28 14:59:01,177 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 14:59:01,178 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 14:59:01,178 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:00:04,830 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:00:04,832 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:00:04,833 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:00:04,920 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:04,924 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:00:04,924 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:00:04,957 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:04,958 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:00:04,958 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:00:04,981 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:04,982 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:00:04,982 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:00:05,032 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,033 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:00:05,034 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:00:05,129 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,131 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:00:05,132 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:00:05,162 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,163 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:00:05,164 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:00:05,331 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,334 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:00:05,335 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:00:05,374 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,375 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:00:05,376 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:00:05,410 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,411 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:00:05,412 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:00:05,440 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,441 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:00:05,442 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:00:05,476 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,477 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:00:05,478 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:00:05,814 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,818 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:00:05,818 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:00:05,849 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,850 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:00:05,851 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:00:05,883 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,884 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:00:05,886 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:00:05,961 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:00:05,962 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:00:05,962 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:00:06,174 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:187 - ℹ️ 未找到特定标记，保留原文。
+2026-04-28 15:00:06,176 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:00:06,176 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:00:06,176 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:03:17,094 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:03:17,095 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:03:17,095 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:03:17,191 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,194 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:03:17,195 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:03:17,233 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,235 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:03:17,235 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:03:17,259 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,260 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:03:17,261 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:03:17,313 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,315 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:03:17,315 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:03:17,412 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,415 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:03:17,415 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:03:17,440 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,442 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:03:17,442 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:03:17,604 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,607 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:03:17,607 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:03:17,647 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,649 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:03:17,649 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:03:17,688 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,689 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:03:17,689 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:03:17,717 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,719 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:03:17,719 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:03:17,752 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:17,753 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:03:17,753 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:03:18,076 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:18,079 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:03:18,079 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:03:18,111 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:18,112 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:03:18,113 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:03:18,145 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:18,147 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:03:18,147 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:03:18,226 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:03:18,229 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:03:18,229 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:03:18,452 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:187 - ℹ️ 未找到特定标记，保留原文。
+2026-04-28 15:03:18,454 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:03:18,454 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:03:18,454 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:04:03,488 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:04:03,489 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:04:03,490 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:04:03,577 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,579 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:04:03,580 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:04:03,611 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,612 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:04:03,613 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:04:03,641 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,642 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:04:03,642 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:04:03,691 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,693 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:04:03,693 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:04:03,787 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,790 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:04:03,790 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:04:03,813 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,815 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:04:03,815 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:04:03,983 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:03,986 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:04:03,987 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:04:04,024 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,025 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:04:04,026 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:04:04,060 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,061 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:04:04,061 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:04:04,090 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,091 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:04:04,091 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:04:04,122 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,124 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:04:04,124 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:04:04,456 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,459 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:04:04,460 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:04:04,491 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,492 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:04:04,492 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:04:04,525 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,526 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:04:04,527 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:04:04,602 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:184 - ⚠️ 未检测到章节标题，回退到以'第一条'截断。
+2026-04-28 15:04:04,604 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:04:04,605 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:04:04,837 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:187 - ℹ️ 未找到特定标记，保留原文。
+2026-04-28 15:04:04,838 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:04:04,839 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:04:04,839 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:05:31,360 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:05:31,361 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:05:31,361 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:05:31,450 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,453 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:05:31,454 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:05:31,486 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,487 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:05:31,488 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:05:31,511 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,512 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:05:31,512 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:05:31,561 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,562 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:05:31,563 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:05:31,652 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,654 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:05:31,655 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:05:31,680 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,681 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:05:31,682 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:05:31,843 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,846 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:05:31,847 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:05:31,887 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,888 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:05:31,888 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:05:31,924 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,925 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:05:31,926 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:05:31,955 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,956 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:05:31,956 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:05:31,987 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:31,989 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:05:31,990 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:05:32,335 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:32,339 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:05:32,339 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:05:32,372 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:32,373 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:05:32,374 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:05:32,407 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:32,410 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:05:32,410 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:05:32,484 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:178 - ✅ 使用宽泛正则匹配成功
+2026-04-28 15:05:32,486 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:05:32,486 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:05:33,173 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:05:33,173 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:05:33,174 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:06:21,542 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:06:21,544 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:06:21,544 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:06:21,636 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,640 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:06:21,641 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:06:21,674 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,675 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:06:21,675 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:06:21,700 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,701 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:06:21,701 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:06:21,752 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,754 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:06:21,754 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:06:21,854 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,856 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:06:21,857 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:06:21,880 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:21,881 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:06:21,882 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:06:22,051 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,054 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:06:22,055 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:06:22,093 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,094 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:06:22,094 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:06:22,129 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,130 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:06:22,130 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:06:22,161 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,162 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:06:22,162 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:06:22,195 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,196 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:06:22,196 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:06:22,521 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,524 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:06:22,525 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:06:22,555 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,557 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:06:22,557 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:06:22,591 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,592 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:06:22,592 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:06:22,678 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:191 - ✅ 成功通过回溯法定位正文第一章
+2026-04-28 15:06:22,679 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:06:22,680 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:06:22,907 - legal_rag_agent - WARNING - doc_parser.py:deep_clean:172 - 未找到'第一条'，跳过处理
+2026-04-28 15:06:22,909 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:06:22,909 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:06:22,909 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 15:11:24,411 - legal_rag_agent - INFO - doc_parser.py:__init__:21 - 初始化完成。日志保存目录: cleaned_output
+2026-04-28 15:11:24,413 - legal_rag_agent - INFO - doc_parser.py:run:38 - 🔍 发现 16 个文件，开始清洗...
+
+2026-04-28 15:11:24,413 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\上市公司治理准则.docx
+2026-04-28 15:11:24,527 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,533 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\上市公司治理准则.txt
+2026-04-28 15:11:24,534 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国专利法_20201017.docx
+2026-04-28 15:11:24,569 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,571 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 15:11:24,571 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国义务教育法_20181229.docx
+2026-04-28 15:11:24,597 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,598 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国义务教育法_20181229.txt
+2026-04-28 15:11:24,598 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国企业破产法_20060827.docx
+2026-04-28 15:11:24,660 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,662 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国企业破产法_20060827.txt
+2026-04-28 15:11:24,663 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国公司法_20231229.docx
+2026-04-28 15:11:24,784 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,786 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国公司法_20231229.txt
+2026-04-28 15:11:24,786 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国兵役法_20210820.docx
+2026-04-28 15:11:24,815 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:24,817 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国兵役法_20210820.txt
+2026-04-28 15:11:24,817 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国刑法_20201226.docx
+2026-04-28 15:11:25,021 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:189 - ✅ 成功通过回溯法定位正文第一编
+2026-04-28 15:11:25,024 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国刑法_20201226.txt
+2026-04-28 15:11:25,024 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国劳动法_20181229.docx
+2026-04-28 15:11:25,061 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,063 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国劳动法_20181229.txt
+2026-04-28 15:11:25,063 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国合伙企业法_20060827.docx
+2026-04-28 15:11:25,101 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,103 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国合伙企业法_20060827.txt
+2026-04-28 15:11:25,103 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国国防法_20201226.docx
+2026-04-28 15:11:25,133 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,134 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国国防法_20201226.txt
+2026-04-28 15:11:25,134 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国教育法_20210429.docx
+2026-04-28 15:11:25,166 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,167 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国教育法_20210429.txt
+2026-04-28 15:11:25,168 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国民法典_20200528.docx
+2026-04-28 15:11:25,519 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:189 - ✅ 成功通过回溯法定位正文第一编
+2026-04-28 15:11:25,523 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国民法典_20200528.txt
+2026-04-28 15:11:25,524 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国监察法_20241225.docx
+2026-04-28 15:11:25,557 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,558 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国监察法_20241225.txt
+2026-04-28 15:11:25,559 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国著作权法_20201111.docx
+2026-04-28 15:11:25,593 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,594 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国著作权法_20201111.txt
+2026-04-28 15:11:25,595 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\中华人民共和国证券法_20191228.docx
+2026-04-28 15:11:25,669 - legal_rag_agent - DEBUG - doc_parser.py:deep_clean:198 - ✅ 成功通过回溯定位正文第一章
+2026-04-28 15:11:25,671 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\中华人民共和国证券法_20191228.txt
+2026-04-28 15:11:25,672 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:83 - 正在处理: F:\pythonproject\legal\legal_docx\全国法院民商事审判工作会议纪要.docx
+2026-04-28 15:11:25,881 - legal_rag_agent - WARNING - doc_parser.py:deep_clean:172 - 未找到'第一条'，跳过处理
+2026-04-28 15:11:25,883 - legal_rag_agent - INFO - doc_parser.py:clean_and_save:104 -    ✅ 已保存: cleaned_output\全国法院民商事审判工作会议纪要.txt
+2026-04-28 15:11:25,883 - legal_rag_agent - INFO - doc_parser.py:run:64 - 
+✅ 清洗完成！共处理 16 个文件。
+2026-04-28 15:11:25,883 - legal_rag_agent - INFO - doc_parser.py:run:65 - 📂 结果已保存至: cleaned_output
+2026-04-28 16:37:41,181 - legal_rag_agent - INFO - vector_store.py:text_loader:83 - 📄 正在加载单文件: F:\pythonproject\legal\knowledge\cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 16:38:21,848 - legal_rag_agent - INFO - vector_store.py:text_loader:83 - 📄 正在加载单文件: F:\pythonproject\legal\knowledge\cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 16:38:21,848 - legal_rag_agent - INFO - vector_store.py:text_loader:88 - ✅ 单文件加载完成
+2026-04-28 16:38:34,041 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:40:41,071 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:42:43,487 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:43:40,841 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:43:41,811 - legal_rag_agent - INFO - vector_store.py:text_loader:76 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-28 16:44:03,838 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:44:04,839 - legal_rag_agent - INFO - vector_store.py:text_loader:76 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-28 16:44:44,284 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:44:45,220 - legal_rag_agent - INFO - vector_store.py:text_loader:76 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-28 16:45:25,717 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:45:26,532 - legal_rag_agent - INFO - vector_store.py:text_loader:76 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-28 16:51:16,023 - legal_rag_agent - INFO - vector_store.py:text_loader:62 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\knowledge\cleaned_output
+2026-04-28 16:51:16,840 - legal_rag_agent - INFO - vector_store.py:text_loader:76 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-28 17:07:47,119 - legal_rag_agent - INFO - vector_store.py:text_loader:83 - 📄 正在加载单文件: F:\pythonproject\legal\knowledge\cleaned_output\中华人民共和国专利法_20201017.txt
+2026-04-28 17:07:47,120 - legal_rag_agent - INFO - vector_store.py:text_loader:88 - ✅ 单文件加载完成
+2026-04-28 17:07:47,120 - legal_rag_agent - INFO - vector_store.py:add_documents:101 - 开始入库文档，共 1 个

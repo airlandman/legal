@@ -1,0 +1,12 @@
+2026-05-06 21:17:11,964 - legal_rag_agent - INFO - vector_store.py:text_loader:237 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\data\cleaned_output
+2026-05-06 21:17:13,425 - legal_rag_agent - INFO - vector_store.py:text_loader:251 - ✅ 目录加载完成，共加载 16 个文档。
+2026-05-06 21:17:57,262 - legal_rag_agent - INFO - vector_store.py:text_loader:237 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\data\cleaned_output
+2026-05-06 21:17:58,589 - legal_rag_agent - INFO - vector_store.py:text_loader:251 - ✅ 目录加载完成，共加载 16 个文档。
+2026-05-06 21:17:58,589 - legal_rag_agent - INFO - vector_store.py:add_documents:304 - 🔍 开始处理文档，待检测数量: 16 个
+2026-05-06 21:17:58,590 - legal_rag_agent - INFO - vector_store.py:add_documents:324 - 📥 准备入库新文档: 16 个
+2026-05-06 21:21:16,814 - legal_rag_agent - INFO - vector_store.py:BM25_add_documents:275 - 🔍 BM25开始处理文档，待处理数量: {len(docs)} 个
+2026-05-06 21:21:16,870 - legal_rag_agent - INFO - vector_store.py:BM25_add_documents:277 -    📦 子块数量: 1969 个
+2026-05-06 21:21:16,991 - legal_rag_agent - INFO - vector_store.py:BM25_add_documents:290 - 💾 BM25 索引已持久化保存到 .\data\bm25_index.pkl
+2026-05-06 21:21:16,998 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:218 -    📋 法律名单已更新，共 0 部（本次新增 0 部）
+2026-05-06 21:21:17,184 - legal_rag_agent - INFO - vector_store.py:add_documents:347 - ✅ 文档入库及名单更新完成。
+2026-05-06 21:21:17,185 - legal_rag_agent - INFO - vector_store.py:add_documents:348 -    📊 当前向量库总量: 2222 块

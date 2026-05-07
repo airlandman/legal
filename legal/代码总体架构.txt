@@ -1,0 +1,65 @@
+legal-agent-core:
+│  .env                  # 环境变量
+│  main.py               # 项目主入口：初始化 FastAPI/Flask 应用，注册路由
+│  requirements.txt      # 依赖管理
+│  config.yaml           # 系统配置：模型参数、RAG 阈值、日志级别
+│
+├─apis                    # [接口层] 对外暴露的业务接口
+│  chat_api.py           # 法律咨询对话接口
+│  case_api.py           # 案件管理接口（创建案件、上传证据）
+│  report_api.py         # 法律文书/报告生成接口
+│  __init__.py
+│
+├─core                    # [核心编排层]
+│  agent_orchestrator.py # Agent 编排器：基于 LangGraph 或 Agno 的状态机逻辑
+│  legal_planner.py      # 法律任务规划器：拆解案情 -> 检索 -> 分析 -> 起草
+│  context_manager.py    # 上下文管理器：管理长对话和案件上下文窗口
+│  __init__.py
+│
+├─entity                  # [实体层] 数据对象定义
+│  user_entity.py        # 用户实体（律师/当事人）
+│  case_entity.py        # 案件实体（案由、当事人、状态）
+│  document_entity.py    # 法律文档实体（合同、判决书、证据）
+│  message_entity.py     # 对话消息实体
+│  __init__.py
+│
+├─knowledge               # [知识库层]
+│  vector_store.py       # 向量数据库操作类（Milvus/Chroma/Pinecone）
+│  doc_parser.py         # 文档解析器：处理 PDF/Word 判决书、法条
+│  graph_store.py        # 知识图谱存储（可选：用于法条关联分析）
+│  __init__.py
+│
+├─models                  # [模型层]
+│  llm.py         # 大模型客户端（封装 Qwen/GPT/Claude 等）
+│  embedding_model.py    # 嵌入模型（用于法条和案例向量化）
+│  reranker_model.py     # 重排序模型（提高法律检索准确度）
+│  __init__.py
+│
+├─prompt                  # [提示词层]
+│  system_prompts.py     # 系统级提示词（角色设定：资深律师/法官助理）
+│  task_prompts.py       # 任务级提示词（合同审查、风险评估、文书起草）
+│  few_shot_examples.py  # 少样本示例（提供高质量的法律问答范例）
+│  __init__.py
+│
+├─tasks                   # [任务层]
+│  task_factory.py       # 任务工厂：根据意图创建不同类型的法律任务
+│  workflow_manager.py   # 工作流管理器：处理复杂的多步骤法律流程
+│  audit_logger.py       # 审计日志：记录所有 AI 决策过程（合规性关键）
+│  __init__.py
+│
+├─tools                   # [工具层]
+│  tool_registry.py      # 工具注册中心
+│  legal_search.py       # 法律检索工具（调用外部法规库或内部知识库）
+│  doc_generator.py      # 文书生成工具（基于模板生成 Word/PDF）
+│  calculator.py         # 法律计算器（诉讼费、利息、赔偿金计算）
+│  __init__.py
+│
+├─utils                   # [工具类层]
+│  logger.py             # 日志配置
+│  config.py           # 配置文件
+│  __init__.py
+│
+└─data                    # [数据层]
+    laws_dataset.json     # 基础法律法规数据集
+    templates/            # 法律文书模板（起诉状、合同模板）
+    cache/                # 缓存目录

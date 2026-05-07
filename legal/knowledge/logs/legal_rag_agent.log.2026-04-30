@@ -1,0 +1,117 @@
+2026-04-30 16:30:21,120 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:30:21,122 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:30:21,122 - legal_rag_agent - INFO - vector_store.py:add_documents:244 - 开始入库文档，共 1 个
+2026-04-30 16:30:27,861 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:30:28,172 - legal_rag_agent - INFO - vector_store.py:add_documents:263 - ✅ 文档已入库。父块数: 857, 子块数: 4509
+2026-04-30 16:35:55,978 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:35:55,979 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:35:55,979 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:35:55,979 - legal_rag_agent - INFO - vector_store.py:add_documents:270 - 📥 准备入库新文档: 1 个
+2026-04-30 16:36:02,606 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:36:02,745 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:36:02,745 - legal_rag_agent - INFO - vector_store.py:add_documents:286 -    📊 当前向量库总量: 4574 块
+2026-04-30 16:38:19,912 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:38:19,913 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:38:19,913 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:38:19,913 - legal_rag_agent - INFO - vector_store.py:add_documents:270 - 📥 准备入库新文档: 1 个
+2026-04-30 16:38:25,877 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:38:26,032 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:38:26,032 - legal_rag_agent - INFO - vector_store.py:add_documents:286 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:41:42,994 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:41:42,994 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:41:42,994 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:41:42,998 - legal_rag_agent - INFO - vector_store.py:add_documents:271 - 📥 准备入库新文档: 1 个
+2026-04-30 16:41:43,000 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:41:43,235 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:41:43,235 - legal_rag_agent - INFO - vector_store.py:add_documents:286 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:45:48,491 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:45:48,492 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:45:48,492 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:45:48,493 - legal_rag_agent - INFO - vector_store.py:add_documents:271 - 📥 准备入库新文档: 1 个
+2026-04-30 16:45:48,495 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:45:48,739 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:45:48,739 - legal_rag_agent - INFO - vector_store.py:add_documents:286 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:46:29,425 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:46:29,425 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 16:46:29,425 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:46:29,431 - legal_rag_agent - INFO - vector_store.py:add_documents:272 - 📥 准备入库新文档: 1 个
+2026-04-30 16:46:29,432 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 16:46:29,670 - legal_rag_agent - INFO - vector_store.py:add_documents:286 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:46:29,671 - legal_rag_agent - INFO - vector_store.py:add_documents:287 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:57:12,312 - legal_rag_agent - INFO - vector_store.py:text_loader:250 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:57:12,312 - legal_rag_agent - INFO - vector_store.py:text_loader:261 - ✅ 单文件加载完成，识别法律名: 上市公司治理准则
+2026-04-30 16:57:12,313 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:57:12,319 - legal_rag_agent - INFO - vector_store.py:add_documents:307 - 📥 准备入库新文档: 1 个
+2026-04-30 16:57:12,322 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 1 部）
+2026-04-30 16:57:12,607 - legal_rag_agent - INFO - vector_store.py:add_documents:321 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:57:12,607 - legal_rag_agent - INFO - vector_store.py:add_documents:322 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:57:36,510 - legal_rag_agent - INFO - vector_store.py:text_loader:250 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:57:36,511 - legal_rag_agent - INFO - vector_store.py:text_loader:261 - ✅ 单文件加载完成，识别法律名: 上市公司治理准则
+2026-04-30 16:57:36,512 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:57:36,515 - legal_rag_agent - INFO - vector_store.py:add_documents:307 - 📥 准备入库新文档: 1 个
+2026-04-30 16:57:36,517 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 1 部）
+2026-04-30 16:57:36,844 - legal_rag_agent - INFO - vector_store.py:add_documents:321 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:57:36,844 - legal_rag_agent - INFO - vector_store.py:add_documents:322 -    📊 当前向量库总量: 4639 块
+2026-04-30 16:58:18,368 - legal_rag_agent - INFO - vector_store.py:text_loader:250 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 16:58:18,368 - legal_rag_agent - INFO - vector_store.py:text_loader:261 - ✅ 单文件加载完成，识别法律名: 上市公司治理准则
+2026-04-30 16:58:18,368 - legal_rag_agent - INFO - vector_store.py:add_documents:285 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 16:58:18,372 - legal_rag_agent - INFO - vector_store.py:add_documents:307 - 📥 准备入库新文档: 1 个
+2026-04-30 16:58:18,373 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 1 部）
+2026-04-30 16:58:18,640 - legal_rag_agent - INFO - vector_store.py:add_documents:321 - ✅ 文档入库及名单更新完成。
+2026-04-30 16:58:18,640 - legal_rag_agent - INFO - vector_store.py:add_documents:322 -    📊 当前向量库总量: 4639 块
+2026-04-30 17:28:09,002 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:28:09,003 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:28:09,003 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:28:09,004 - legal_rag_agent - INFO - vector_store.py:add_documents:270 - 📥 准备入库新文档: 1 个
+2026-04-30 17:28:09,005 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 17:28:09,265 - legal_rag_agent - INFO - vector_store.py:add_documents:286 - ✅ 文档入库及名单更新完成。
+2026-04-30 17:28:09,265 - legal_rag_agent - INFO - vector_store.py:add_documents:287 -    📊 当前向量库总量: 4639 块
+2026-04-30 17:29:08,017 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:29:08,018 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:29:08,018 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:29:24,548 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:29:24,548 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:29:24,548 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:29:24,551 - legal_rag_agent - INFO - vector_store.py:add_documents:273 - 📥 准备入库新文档: 1 个
+2026-04-30 17:29:24,553 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 17:29:24,793 - legal_rag_agent - INFO - vector_store.py:add_documents:289 - ✅ 文档入库及名单更新完成。
+2026-04-30 17:29:24,793 - legal_rag_agent - INFO - vector_store.py:add_documents:290 -    📊 当前向量库总量: 4639 块
+2026-04-30 17:30:56,103 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:30:56,104 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:30:56,104 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:30:56,109 - legal_rag_agent - INFO - vector_store.py:add_documents:273 - 📥 准备入库新文档: 1 个
+2026-04-30 17:30:56,110 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 17:30:56,351 - legal_rag_agent - INFO - vector_store.py:add_documents:289 - ✅ 文档入库及名单更新完成。
+2026-04-30 17:30:56,352 - legal_rag_agent - INFO - vector_store.py:add_documents:290 -    📊 当前向量库总量: 4639 块
+2026-04-30 17:32:52,913 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:32:52,914 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:32:52,914 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:32:52,916 - legal_rag_agent - INFO - vector_store.py:add_documents:273 - 📥 准备入库新文档: 1 个
+2026-04-30 17:32:52,919 - legal_rag_agent - INFO - vector_store.py:update_law_names_from_documents:187 -    📋 法律名单已更新，共 17 部（本次新增 0 部）
+2026-04-30 17:32:53,154 - legal_rag_agent - INFO - vector_store.py:add_documents:289 - ✅ 文档入库及名单更新完成。
+2026-04-30 17:32:53,154 - legal_rag_agent - INFO - vector_store.py:add_documents:290 -    📊 当前向量库总量: 4639 块
+2026-04-30 17:33:50,191 - legal_rag_agent - INFO - vector_store.py:text_loader:227 - 📄 正在加载单文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt
+2026-04-30 17:33:50,192 - legal_rag_agent - INFO - vector_store.py:text_loader:232 - ✅ 单文件加载完成
+2026-04-30 17:33:50,192 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 1 个
+2026-04-30 17:33:50,193 - legal_rag_agent - DEBUG - vector_store.py:add_documents:265 - ⏭️ 跳过已存在法律: 上市公司治理准则 (文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt)
+2026-04-30 17:33:50,193 - legal_rag_agent - INFO - vector_store.py:add_documents:270 - ✅ 无新法律文档需要入库，名单与数据库已最新。
+2026-04-30 17:34:27,365 - legal_rag_agent - INFO - vector_store.py:text_loader:206 - 📂 检测到目录，开始批量加载: F:\pythonproject\legal\data\cleaned_output
+2026-04-30 17:34:28,180 - legal_rag_agent - INFO - vector_store.py:text_loader:220 - ✅ 目录加载完成，共加载 16 个文档。
+2026-04-30 17:34:28,180 - legal_rag_agent - INFO - vector_store.py:add_documents:249 - 🔍 开始处理文档，待检测数量: 16 个
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 上市公司治理准则 (文件: F:\pythonproject\legal\data\cleaned_output\上市公司治理准则.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国专利法_20201017 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国专利法_20201017.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国义务教育法_20181229 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国义务教育法_20181229.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国企业破产法_20060827 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国企业破产法_20060827.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国公司法_20231229 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国公司法_20231229.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国兵役法_20210820 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国兵役法_20210820.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国刑法_20201226 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国刑法_20201226.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国劳动法_20181229 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国劳动法_20181229.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国合伙企业法_20060827 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国合伙企业法_20060827.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国国防法_20201226 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国国防法_20201226.txt)
+2026-04-30 17:34:28,181 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国教育法_20210429 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国教育法_20210429.txt)
+2026-04-30 17:34:28,182 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国著作权法_20201111 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国著作权法_20201111.txt)
+2026-04-30 17:34:28,182 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国监察法_20241225 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国监察法_20241225.txt)
+2026-04-30 17:34:28,182 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国证券法_20191228 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国证券法_20191228.txt)
+2026-04-30 17:34:28,182 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 中华人民共和国民法典_20200528 (文件: F:\pythonproject\legal\data\cleaned_output\中华人民共和国民法典_20200528.txt)
+2026-04-30 17:34:28,185 - legal_rag_agent - DEBUG - vector_store.py:add_documents:264 - ⏭️ 跳过已存在法律: 全国法院民商事审判工作会议纪要 (文件: F:\pythonproject\legal\data\cleaned_output\全国法院民商事审判工作会议纪要.txt)
+2026-04-30 17:34:28,185 - legal_rag_agent - INFO - vector_store.py:add_documents:266 - ✅ 无新法律文档需要入库，名单与数据库已最新。
